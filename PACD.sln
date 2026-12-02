@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PACD", "PACD\PACD.csproj", "{815BC9F9-13AF-4A81-ACE8-5D2444023DAD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{815BC9F9-13AF-4A81-ACE8-5D2444023DAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{815BC9F9-13AF-4A81-ACE8-5D2444023DAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{815BC9F9-13AF-4A81-ACE8-5D2444023DAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{815BC9F9-13AF-4A81-ACE8-5D2444023DAD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2EAA738E-E6F5-453D-86E7-E472C8959CBF}
+	EndGlobalSection
+EndGlobal
